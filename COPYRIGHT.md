@@ -1,6 +1,6 @@
 # Copyright and authors
 
-The principle authors and copyright holders of the ZeroMQInterface
+The principal authors and copyright holders of the ZeroMQInterface
 package, elsewhere in this package referred to as "the ZeroMQInterface
 team", are, in alphabetical order:
 
