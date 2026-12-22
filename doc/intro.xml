@@ -39,7 +39,7 @@ Or
 > ./configure --with-zmq=path-to-your-zeromq
 > make
 </Log>
-to specify where &ZeroMQ; is located in you system.
+to specify where &ZeroMQ; is located in your system.
 </Section>
 
 <Section Label="feedback">

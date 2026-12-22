@@ -111,7 +111,7 @@ subscriber sockets.
 <ManSection>
 <Func Name="ZmqSubscriberSocket" Arg="[uri, [identity]]"/>
 <Description>
-A subscriber socket receives messages from a publisher socket. It can subscribe to only a specific subseet of messages
+A subscriber socket receives messages from a publisher socket. It can subscribe to only a specific subset of messages
 (see the <Ref Func="ZmqSubscribe"/> function) or receive all of them.
 </Description>
 </ManSection>
@@ -290,7 +290,7 @@ gap> ZmqReceiveList(z2);
 <ManSection>
 <Func Name="ZmqReceiveListAsString" Arg="socket, separator"/>
 <Description>
-<C>ZmqReceiveListAsString</C> works like <C>ZmqReceiveList</C>, but will return the result a single string, with
+<C>ZmqReceiveListAsString</C> works like <C>ZmqReceiveList</C>, but will return the result as a single string, with
 multiple parts separated by <C>separator</C>.
 
 <Example><![CDATA[
